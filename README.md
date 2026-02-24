@@ -1,2 +1,2 @@
-# MLOPs
+# mlops-huggingface
 Practice for MLOps
